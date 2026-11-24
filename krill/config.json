@@ -1,0 +1,31 @@
+{
+  "prompt_region": [
+    751,
+    356,
+    480,
+    355
+  ],
+  "timer_region": null,
+  "input_point": [
+    810,
+    775
+  ],
+  "descend_max_presses": 6,
+  "descend_check_interval": 0.5,
+  "post_descend_wait": 3.0,
+  "post_answer_wait": 4.0,
+  "backspace_hold_seconds": 2.0,
+  "round_seconds": 25,
+  "safe_at": 10,
+  "obscure_guesses": 3,
+  "gap_between_guesses": 2.0,
+  "type_interval": 0.02,
+  "toggle_key": "f4",
+  "model": "claude-haiku-5-5",
+  "tesseract_cmd": null,
+  "descend_point": [
+    1006,
+    770
+  ],
+  "backspace_clear_count": 30
+}
