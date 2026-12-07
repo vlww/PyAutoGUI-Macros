@@ -1,18 +1,3 @@
-"""
-Krillion (Roblox) auto-player.
-
-Reads the prompt + timer off the screen with OCR, asks Claude for obscure
-(but valid) answers, types them in, and falls back to a safe answer when the
-timer drops under SAFE_AT seconds.
-
-Hotkeys (work while Roblox is focused):
-  F6  calibrate PROMPT region   (hover top-left, press F6, hover bottom-right, press F6)
-  F7  calibrate TIMER region    (same two-press flow)
-  F8  set INPUT BOX click point (hover over the answer box, press F8)
-  F4  start / pause the bot (F9 opens Roblox's developer console, so it's not used)
-  F10 quit
-"""
-
 import json
 import os
 import unicodedata
